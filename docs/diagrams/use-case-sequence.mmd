@@ -1,0 +1,29 @@
+%% Sequence diagram: visitor switches language (covers FR-01, FR-10, AC-01..AC-05)
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser (index.html)
+    participant A as app.js (I18n module)
+    participant S as localStorage
+    participant H as InfinityFree (HTTPS)
+
+    V->>B: Open https://<subdomain>/?lang=kk
+    B->>H: GET index.html, styles.css, app.js
+    H-->>B: 200 OK (UTF-8)
+    B->>A: DOMContentLoaded
+    A->>A: pickLanguage(): ?lang param > localStorage > browser language > en
+    A->>S: getItem("lang")
+    S-->>A: null or saved code
+    A->>H: GET i18n/kk.json
+    H-->>A: dictionary (UTF-8 JSON)
+    A->>B: fill every [data-i18n] element, set <title>, meta description
+    A->>B: document.documentElement.lang = "kk"
+    V->>B: Click button data-testid="lang-ru"
+    B->>A: setLanguage("ru")
+    A->>H: GET i18n/ru.json (cached after first load)
+    H-->>A: dictionary
+    A->>B: re-render text, <html lang="ru">, aria-pressed on RU
+    A->>S: setItem("lang", "ru")
+    A->>B: history.replaceState(?lang=ru)
+    alt JSON cannot be loaded
+        A->>B: keep built-in English text, show small notice
+    end

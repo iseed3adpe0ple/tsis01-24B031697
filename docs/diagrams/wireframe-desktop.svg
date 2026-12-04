@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1080" font-family="Arial, sans-serif" font-size="14">
+  <title>Low-fidelity wireframe: desktop (1280 px)</title>
+  <rect width="960" height="1080" fill="#fff"/>
+  <g fill="none" stroke="#444" stroke-width="2">
+    <rect x="20" y="20" width="920" height="60"/>
+    <rect x="20" y="100" width="920" height="200"/>
+    <rect x="20" y="320" width="450" height="170"/>
+    <rect x="490" y="320" width="450" height="170"/>
+    <rect x="20" y="510" width="920" height="120"/>
+    <rect x="20" y="650" width="450" height="130"/>
+    <rect x="490" y="650" width="450" height="130"/>
+    <rect x="20" y="800" width="560" height="200"/>
+    <rect x="600" y="800" width="340" height="200"/>
+    <rect x="20" y="1020" width="920" height="40"/>
+  </g>
+  <g fill="#444">
+    <text x="36" y="56">DB  Deniyel Bedelov</text>
+    <text x="300" y="56">Education  Subjects  Activities  Projects  Plans  Contact</text>
+    <rect x="790" y="38" width="40" height="26" fill="none" stroke="#444"/><text x="799" y="56">KK</text>
+    <rect x="835" y="38" width="40" height="26" fill="none" stroke="#444"/><text x="844" y="56">RU</text>
+    <rect x="880" y="38" width="40" height="26" fill="none" stroke="#444"/><text x="889" y="56">EN</text>
+    <text x="40" y="140" font-size="22">INTRO: name (large heading)</text>
+    <text x="40" y="175">1–2 sentences: IS student at KBTU, interests</text>
+    <rect x="40" y="200" width="140" height="36" fill="none" stroke="#444"/><text x="56" y="223">Contact me</text>
+    <rect x="195" y="200" width="140" height="36" fill="none" stroke="#444"/><text x="211" y="223">See projects</text>
+    <text x="36" y="345">EDUCATION (timeline)</text>
+    <text x="36" y="375">• KBTU, Information Systems, 2024–2028</text>
+    <text x="36" y="400">• Lyceum No. 134 (9–11)</text>
+    <text x="36" y="425">• Gymnasium No. 22 (1–8)</text>
+    <text x="36" y="450">• STEP academy diploma</text>
+    <text x="506" y="345">SUBJECTS (cards grid)</text>
+    <g fill="none" stroke="#444"><rect x="506" y="360" width="130" height="50"/><rect x="646" y="360" width="130" height="50"/><rect x="786" y="360" width="130" height="50"/><rect x="506" y="420" width="130" height="50"/><rect x="646" y="420" width="130" height="50"/><rect x="786" y="420" width="130" height="50"/></g>
+    <text x="36" y="535">ACTIVITIES: hobbies | achievements | extracurricular (3 columns)</text>
+    <text x="36" y="675">PROJECTS: AID, Smart Campus</text>
+    <text x="506" y="675">PLANS: 2028 → master's abroad</text>
+    <text x="36" y="825">CONTACT FORM: name / e-mail / message / [Send]</text>
+    <text x="36" y="850">error messages appear under fields</text>
+    <text x="616" y="825">LINKS: e-mail, GitHub, LinkedIn</text>
+    <text x="616" y="850">PRIVACY: short statement</text>
+    <text x="36" y="1045">FOOTER: © 2026, link to source repository</text>
+  </g>
+</svg>

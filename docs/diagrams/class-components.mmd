@@ -1,0 +1,68 @@
+%% Component / class diagram of the static front end
+classDiagram
+    direction LR
+    class index_html {
+      <<page>>
+      header: nav, lang buttons, menu button
+      main: 8 sections with data-section
+      footer
+    }
+    class page_404_html {
+      <<page>>
+      lang buttons
+      link to home
+    }
+    class styles_css {
+      <<stylesheet>>
+      CSS variables (colours, spacing)
+      mobile-first layout
+      prefers-reduced-motion
+    }
+    class I18n {
+      <<app.js module>>
+      +SUPPORTED: kk, ru, en
+      +pickLanguage() string
+      +load(code) Promise~Dictionary~
+      +apply(dict) void
+      +setLanguage(code) void
+    }
+    class Menu {
+      <<app.js module>>
+      +toggle() void
+      +closeOnLinkClick() void
+    }
+    class ContactForm {
+      <<app.js module>>
+      +validate() bool
+      +showError(field, key) void
+      +openMailClient() void
+    }
+    class Reveal {
+      <<app.js module>>
+      +observe(sections) void
+    }
+    class Dictionary {
+      <<JSON: i18n/kk.json, ru.json, en.json>>
+      meta.title
+      meta.description
+      nav.*
+      sections.*
+      form.errors.*
+    }
+    class htaccess {
+      <<.htaccess>>
+      force HTTPS
+      security headers
+      ErrorDocument 404
+    }
+    index_html --> styles_css : uses
+    page_404_html --> styles_css : uses
+    index_html --> I18n : loads app.js
+    page_404_html --> I18n : loads app.js
+    I18n --> Dictionary : fetch
+    index_html --> Menu
+    index_html --> ContactForm
+    index_html --> Reveal
+    ContactForm --> Dictionary : error messages
+    htaccess ..> index_html : serves
+    htaccess ..> page_404_html : ErrorDocument

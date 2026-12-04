@@ -1,0 +1,14 @@
+%% Sitemap of the personal website (one main page with anchored sections + 404 page)
+flowchart TD
+    ROOT["/ (index.html)<br/>?lang=kk | ru | en"]
+    ROOT --> INTRO["#intro<br/>data-section=intro"]
+    ROOT --> EDU["#education<br/>data-section=education"]
+    ROOT --> SUBJ["#subjects<br/>data-section=subjects"]
+    ROOT --> ACT["#activities<br/>data-section=activities"]
+    ROOT --> PROJ["#projects<br/>data-section=projects"]
+    ROOT --> PLANS["#plans<br/>data-section=plans"]
+    ROOT --> CONTACT["#contact<br/>data-section=contact"]
+    ROOT --> PRIV["#privacy<br/>data-section=privacy"]
+    E404["404.html<br/>(any unknown URL)"] -->|link home| ROOT
+    CONTACT -.->|mailto:| MAIL[(Visitor's mail client)]
+    CONTACT -.->|https| EXT["GitHub / LinkedIn"]

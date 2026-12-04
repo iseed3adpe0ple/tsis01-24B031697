@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1100" font-family="Arial, sans-serif" font-size="13">
+  <title>Low-fidelity wireframe: mobile (375 px)</title>
+  <rect width="400" height="1100" fill="#fff"/>
+  <g fill="none" stroke="#444" stroke-width="2">
+    <rect x="12" y="12" width="376" height="1076" rx="18"/>
+    <rect x="24" y="30" width="352" height="50"/>
+    <rect x="24" y="90" width="352" height="150" stroke-dasharray="6 4"/>
+    <rect x="24" y="255" width="352" height="160"/>
+    <rect x="24" y="425" width="352" height="160"/>
+    <rect x="24" y="595" width="352" height="110"/>
+    <rect x="24" y="715" width="352" height="90"/>
+    <rect x="24" y="815" width="352" height="70"/>
+    <rect x="24" y="895" width="352" height="140"/>
+    <rect x="24" y="1045" width="352" height="30"/>
+  </g>
+  <g fill="#444">
+    <text x="36" y="60">DB</text>
+    <rect x="320" y="42" width="44" height="26" fill="none" stroke="#444"/><text x="330" y="60">☰</text>
+    <text x="250" y="60" font-size="11">menu</text>
+    <text x="36" y="110">OPEN MENU (data-testid=menu)</text>
+    <text x="36" y="135">Education / Subjects / Activities</text>
+    <text x="36" y="155">Projects / Plans / Contact</text>
+    <rect x="36" y="180" width="48" height="36" fill="none" stroke="#444"/><text x="48" y="203">KK</text>
+    <rect x="94" y="180" width="48" height="36" fill="none" stroke="#444"/><text x="106" y="203">RU</text>
+    <rect x="152" y="180" width="48" height="36" fill="none" stroke="#444"/><text x="164" y="203">EN</text>
+    <text x="36" y="280">INTRO: name, 2 lines, 2 buttons</text>
+    <text x="36" y="450">EDUCATION: single column</text>
+    <text x="36" y="620">SUBJECTS: cards stacked (1 per row)</text>
+    <text x="36" y="740">ACTIVITIES / PROJECTS stacked</text>
+    <text x="36" y="840">PLANS</text>
+    <text x="36" y="920">CONTACT: form full width,</text>
+    <text x="36" y="940">links under it, then PRIVACY</text>
+    <text x="36" y="1065">FOOTER</text>
+  </g>
+</svg>

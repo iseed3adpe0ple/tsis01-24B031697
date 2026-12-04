@@ -28,7 +28,7 @@ In scope: a static personal website with sections intro, education, subjects, ac
 - Deadline: 6 December 2026, 23:59 (UTC+5).
 - Required automated-check markers: `data-testid="lang-kk|lang-ru|lang-en"`, `data-testid="menu"`, `data-section=...`, `<html lang>` updates on switch.
 - Public repository: no secrets and no private data in files or history.
-- InfinityFree free plan does not send e-mail from PHP, so the contact form cannot submit to a server.
+- On the InfinityFree free plan PHP `mail()` is heavily restricted (most messages are rejected), so the contact form does not submit to a server.
 
 ## Risks
 
