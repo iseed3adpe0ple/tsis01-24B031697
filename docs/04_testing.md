@@ -6,7 +6,7 @@ All executed tests with real results are in [`tests.csv`](tests.csv). The tracea
 
 | AC | Requirement / story | Tests | Result (latest) |
 | --- | --- | --- | --- |
-| AC-01 | FR-01 / US-01 | T-01 | PASS |
+| AC-01 | FR-01 / US-01 | T-01, T-21 | PASS (local and hosted) |
 | AC-02 | FR-01 / US-02 | T-02 | PASS |
 | AC-03 | FR-01 / US-02 | T-03 | PASS |
 | AC-04 | FR-10 / US-03 | T-04 | PASS |
@@ -16,7 +16,7 @@ All executed tests with real results are in [`tests.csv`](tests.csv). The tracea
 | AC-08 | FR-08 / US-06 | T-08 | PASS |
 | AC-09 | FR-08 / US-06 | T-09 | PASS |
 | AC-10 | NFR-02 / US-07 | T-10, T-12 | T-10 PASS, T-12 FAIL (D-03) |
-| AC-11 | FR-11 / US-08 | T-11 | PASS (local); hosted 404 routing to be checked after upload |
+| AC-11 | FR-11 / US-08 | T-11, T-20 | PASS (local and hosted) |
 
 Extra tests without an AC: privacy (T-13), HTML validity (T-14), performance (T-15), security (T-16), i18n consistency (T-17), links (T-18), deployed site (T-19).
 
@@ -45,7 +45,7 @@ Not done yet. Planned after deployment: one other person tests the hosted site o
 | D-01 | T-14 | `<!doctype html>` in lowercase fails html-validate rule `doctype-style` | open |
 | D-02 | T-15 | Layout shift 0.397 on mobile: before JavaScript adds the `js` class, the mobile navigation is shown (no-JS fallback), then hidden, which pushes `<main>` up | open |
 | D-03 | T-12 | Brand link text "DB" does not match its aria-label "Deniyel Bedelov — home" (WCAG 2.5.3 Label in Name) | open |
-| D-04 | T-19 | Release not yet uploaded to InfinityFree `htdocs/` | open |
+| D-04 | T-19 | Release not yet uploaded to InfinityFree `htdocs/` | fixed 2026-12-04: uploaded via File Manager → Upload & Extract; verified by T-20 – T-22 |
 | D-00 | content review before first test run | Completed-subjects list showed current fall 2026 courses as completed | fixed in commit "T5: add real completed subjects…" |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
@@ -53,7 +53,7 @@ Not done yet. Planned after deployment: one other person tests the hosted site o
 - **HTTPS:** `https://deniyel-bedelov.xo.je/` opens with a valid certificate (checked 2026-12-04 in the built-in browser). `.htaccess` redirects HTTP to HTTPS and sets `upgrade-insecure-requests`. No `http://` assets (T-16).
 - **Input validation:** the only input is the contact form. Name (1–80 chars), e-mail (pattern, max 120), message (10–2000 chars) are validated client-side; values are only URL-encoded into a `mailto:` link and never inserted into the page as HTML, so there is no injection path. Nothing is sent to a server (T-09).
 - **Secrets:** the site has no API keys or credentials. Repository grep found no secrets (T-16). Hosting and FTP credentials are not stored in any file.
-- **Security headers:** `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy` and a strict `Content-Security-Policy` (`script-src 'self'`, no inline scripts) are set in `.htaccess`; to be verified on the hosted site.
+- **Security headers:** `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy` and a strict `Content-Security-Policy` (`script-src 'self'`, no inline scripts) are set in `.htaccess` and confirmed on the hosted site (T-22).
 - **Authentication:** none (`has_auth: false`); there is no private area.
 - **Graceful failure:** if a language file cannot be loaded, the built-in English text stays and a notice is shown; `localStorage` errors (private mode) are caught; without JavaScript the navigation is visible and the English content is readable.
 - **Backup:** full source in the public GitHub repository; the deployed copy in `htdocs/` is the release build of `src/`.
