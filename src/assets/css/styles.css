@@ -190,3 +190,4 @@ section:not(.alt) .card { background: var(--bg-alt); }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+.subhead { margin-top: 2rem; }
