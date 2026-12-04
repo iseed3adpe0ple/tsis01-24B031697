@@ -1,4 +1,10 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
+URL: https://deniyel-bedelov.xo.je
+Commit: v1.0 (full 40-character SHA is given in the submission form: git rev-parse v1.0)
+Test credentials: not required (the site has no login)
 Known limitations:
+- Firefox was not tested; tested in Chromium (Chrome, Claude desktop browser) and Safari on iPhone.
+- Language switching needs JavaScript; without JavaScript only the English version is shown.
+- InfinityFree adds an anti-bot JavaScript check on the first visit (the URL gets &i=1 appended).
+- The contact form opens the visitor's mail app (mailto:) because PHP mail() is restricted on InfinityFree free hosting.
+- CSS/JS/JSON are cached for one week, so returning visitors may see an older asset after an update.
+- No photo of the author in v1.0.

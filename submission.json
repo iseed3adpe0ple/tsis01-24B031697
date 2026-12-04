@@ -1,17 +1,24 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031697",
+  "full_name": "Bedelov Deniyel",
+  "group": "Tuesday 13:00-16:00",
+  "site_url": "https://deniyel-bedelov.xo.je",
+  "repo_url": "https://github.com/iseed3adpe0ple/tsis01-24B031697",
   "release_tag": "v1.0",
-  "vibe_platform": "",
-  "vibe_project_url": "",
+  "vibe_platform": "Claude (claude.ai), model Claude Opus 5.5",
+  "vibe_project_url": "https://claude.ai/code/session_01EPYLWSkCnMJanhFZ2JetKb",
   "languages": [
     "kk",
     "ru",
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Firefox was not tested; tested in Chromium (Chrome, Claude desktop browser) and Safari on iPhone",
+    "Language switching needs JavaScript; without JavaScript only the English version is shown",
+    "InfinityFree adds an anti-bot JavaScript check on the first visit (URL gets &i=1)",
+    "Contact form opens the visitor's mail app (mailto:) because PHP mail() is restricted on InfinityFree free hosting",
+    "CSS/JS/JSON are cached for one week, so returning visitors may see an older asset after an update",
+    "No photo of the author in v1.0"
+  ]
 }
