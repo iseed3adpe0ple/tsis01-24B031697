@@ -18,6 +18,8 @@ All executed tests with real results are in [`tests.csv`](tests.csv). The tracea
 | AC-10 | NFR-02 / US-07 | T-10, T-12, T-25 | PASS (T-12 failed, fixed, re-run as T-25) |
 | AC-11 | FR-11 / US-08 | T-11, T-20 | PASS (local and hosted) |
 
+Hosted re-test after fixes: T-28 (CLS 0 and fixes served on https://deniyel-bedelov.xo.je).
+
 Extra tests without an AC: privacy (T-13), HTML validity (T-14), performance (T-15), security (T-16), i18n consistency (T-17), links (T-18), deployed site (T-19).
 
 ## Automated checks
@@ -66,3 +68,7 @@ Not done yet. Planned after deployment: one other person tests the hosted site o
 - Removed a condition that was always true (`code !== DEFAULT_LANG || current.dict === null`).
 - Form validation split into `validate()` and `mailtoHref()`; error re-translation moved into `ContactForm`.
 - CSS: one `--error` colour variable for light and dark themes replaces two duplicated rule blocks; no-JS rules moved to `nojs.css`.
+
+## Hosting observation
+
+InfinityFree adds an anti-bot check: a first visit without its cookie is answered with a small JavaScript page that sets a cookie and reloads the URL with `&i=1` (seen on 2026-12-04 in T-28). Real browsers pass it automatically; tools without JavaScript (curl, some link checkers) see only that check page. Recorded as a hosting limitation in `06_deployment.md`.
