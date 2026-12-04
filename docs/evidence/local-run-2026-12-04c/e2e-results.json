@@ -1,0 +1,32 @@
+{
+ "mobile_overflow": 0,
+ "menu_expanded": "true",
+ "lang_btn_visible_mobile": true,
+ "kk_lang": "kk",
+ "kk_title": "Дэниел Беделов — ҚБТУ-дың ақпараттық жүйелер студенті",
+ "kk_overflow": 0,
+ "img_without_alt": 0,
+ "console_errors_mobile": [],
+ "ru_lang": "ru",
+ "ru_title": "Дэниел Беделов — студент информационных систем КБТУ",
+ "ru_desc": "Персональный сайт Дэниела Беделова: учёб",
+ "ru_url": "http://localhost:8765/?lang=ru",
+ "untranslated_in_ru": [
+  "contact.linkedin"
+ ],
+ "reload_lang": "ru",
+ "param_kk": "kk",
+ "en_back": "en",
+ "education_in_view": true,
+ "form_errors_en": [
+  "Please enter your name.",
+  "Please enter a valid e-mail address, for example name@example.com."
+ ],
+ "form_error_ru_retranslated": "Введите корректный e-mail, например name@example.com.",
+ "bad_email_err": "Введите корректный e-mail, например name@example.com.",
+ "first_tab": "skip-link",
+ "console_errors_desktop": [],
+ "p404_lang": "ru",
+ "p404_title": "Страница не найдена — Дэниел Беделов",
+ "p404_buttons": 3
+}

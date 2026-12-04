@@ -1,0 +1,6 @@
+/* Loaded only inside <noscript>: without JavaScript the mobile menu cannot open,
+   so the navigation is always shown and the menu button is hidden. */
+.nav-wrap { display: block; }
+.menu-button { display: none; }
+.reveal { opacity: 1; transform: none; }
+@media (min-width: 900px) { .nav-wrap { display: flex; } }

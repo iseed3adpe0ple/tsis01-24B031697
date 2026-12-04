@@ -8,6 +8,7 @@
   --accent-ink: #ffffff;
   --line: #ddd8cc;
   --focus: #1a5fb4;
+  --error: #b3261e;
   --radius: 10px;
   --max: 1040px;
   --space: clamp(1rem, 3vw, 1.5rem);
@@ -24,6 +25,7 @@
     --accent-ink: #151517;
     --line: #34343a;
     --focus: #8ab4f8;
+    --error: #f2b8b5;
   }
 }
 
@@ -94,10 +96,6 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .lang-switch button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 
-/* Without JS the mobile menu cannot open, so show navigation. */
-html:not(.js) .nav-wrap { display: block; }
-html:not(.js) .menu-button { display: none; }
-
 @media (min-width: 900px) {
   .menu-button { display: none; }
   .header-inner { flex-wrap: nowrap; }
@@ -135,6 +133,7 @@ p { margin: 0 0 1em; }
 .button:hover { transform: translateY(-1px); }
 .button.primary { background: var(--accent); color: var(--accent-ink); }
 
+.subhead { margin-top: 2rem; }
 .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 0.4rem; }
 
 .timeline { list-style: none; margin: 0; padding: 0 0 0 1.25rem; border-left: 2px solid var(--line); }
@@ -168,9 +167,8 @@ section:not(.alt) .card { background: var(--bg-alt); }
   width: 100%; font: inherit; color: var(--text); background: var(--bg);
   border: 1px solid var(--line); border-radius: var(--radius); padding: 0.6rem 0.75rem; min-height: 44px;
 }
-.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { border-color: #b3261e; }
-.error { color: #b3261e; font-size: 0.92rem; margin: 0.3rem 0 0; min-height: 1em; }
-@media (prefers-color-scheme: dark) { .error { color: #f2b8b5; } .field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { border-color: #f2b8b5; } }
+.field [aria-invalid="true"] { border-color: var(--error); }
+.error { color: var(--error); font-size: 0.92rem; margin: 0.3rem 0 0; min-height: 1em; }
 .form-status { margin-top: 0.75rem; color: var(--muted); }
 
 /* ---------- footer, 404 ---------- */
@@ -190,4 +188,3 @@ section:not(.alt) .card { background: var(--bg-alt); }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
-.subhead { margin-top: 2rem; }
