@@ -1,1 +1,39 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch the language (Kazakh, Russian, English) on every main page",high,1
+FR-02,FR,,"Home page shows a short introduction (name, university, major, one-paragraph summary) and a clear language selector",high,1
+FR-03,FR,,"Education section shows KBTU, major Information Systems (2024-2028), previous schools and the STEP academy diploma",high,1
+FR-04,FR,,Subjects section lists completed subjects with short accurate descriptions,high,1
+FR-05,FR,,"Activities section shows hobbies, achievements and extracurricular activities",medium,1
+FR-06,FR,,Projects section shows projects and experience with links only where safe to publish,medium,1
+FR-07,FR,,Plans section describes future study and career plans,medium,1
+FR-08,FR,,"Contact section provides e-mail, GitHub and LinkedIn links and a contact form that validates input and opens the visitor's mail client",high,2
+FR-09,FR,,Privacy section states what data the site shows and that the site stores no visitor data on a server,high,1
+FR-10,FR,,The chosen language is remembered between visits and can be set with the ?lang= URL parameter,medium,2
+FR-11,FR,,A custom 404 page offers the language switch and a link back to the home page,low,2
+NFR-01,NFR,,Responsiveness: layout works from 375 px to 1920 px wide with no horizontal scrolling,high,1
+NFR-02,NFR,,"Accessibility: semantic landmarks, skip link, visible focus, alt text on every image, WCAG AA colour contrast, full keyboard use",high,1
+NFR-03,NFR,,"Privacy: no phone number, home address, birth date, student documents, grades or photos of other people are published",high,1
+NFR-04,NFR,,"Security: site served only over HTTPS, no http:// assets, no secrets in the repository, security headers set in .htaccess",high,2
+NFR-05,NFR,,"Performance: no frameworks or web fonts, total transfer of the home page under 300 KB, Lighthouse performance 90+ on mobile",medium,2
+NFR-06,NFR,,Maintainability: all visible text lives in one JSON file per language separate from HTML and CSS,high,1
+NFR-07,NFR,,Usability: language selector reachable in one click (or menu + one click on mobile) and terminology consistent across languages,medium,1
+NFR-08,NFR,,"Compatibility: works in current Chrome, Firefox, Edge and Safari (desktop and mobile)",medium,2
+US-01,US,FR-01,As a Kazakh-speaking visitor I want to read the whole site in Kazakh,high,1
+AC-01,AC,US-01,"Given any main page, When I press KK, Then all visible text, navigation, buttons and the page title are in Kazakh and <html lang> is kk",high,1
+US-02,US,FR-01,As a Russian-speaking visitor I want to read the whole site in Russian,high,1
+AC-02,AC,US-02,"Given any main page, When I press RU, Then all visible text, navigation, buttons and the page title are in Russian and <html lang> is ru",high,1
+AC-03,AC,US-02,"Given the site in Russian, When I press EN, Then all text is in English and <html lang> is en",high,1
+US-03,US,FR-10,As a returning visitor I want the site to open in the language I chose last time,medium,2
+AC-04,AC,US-03,"Given I selected RU, When I reload the page, Then the page opens in Russian",medium,2
+AC-05,AC,US-03,"Given the URL ends with ?lang=kk, When I open it, Then the page opens in Kazakh",medium,2
+US-04,US,FR-03,As a recruiter I want to find education and completed subjects quickly,high,1
+AC-06,AC,US-04,"Given the home page, When I click Education in the navigation, Then the page moves to the education section showing KBTU, major and schools",high,1
+US-05,US,NFR-01,As a mobile visitor I want to use the site comfortably on my phone,high,1
+AC-07,AC,US-05,"Given a 375 px wide screen, When I open the site, Then there is no horizontal scrolling and the menu button opens navigation with the language buttons",high,1
+US-06,US,FR-08,As a visitor I want to contact the author without exposing more data than needed,high,2
+AC-08,AC,US-06,"Given the contact form with an invalid e-mail, When I press Send, Then an error message in the current language is shown next to the field",high,2
+AC-09,AC,US-06,"Given a valid form, When I press Send, Then my mail client opens with the message filled in and nothing is sent to a server",high,2
+US-07,US,NFR-02,As a keyboard or screen-reader user I want to reach every link and control,high,1
+AC-10,AC,US-07,"Given only a keyboard, When I press Tab from the top, Then the skip link comes first and every control shows a visible focus outline",high,1
+US-08,US,FR-11,As a visitor who opened a wrong address I want a way back,low,2
+AC-11,AC,US-08,"Given a non-existing URL on the site, When it opens, Then a 404 page in my language links back to the home page",low,2
