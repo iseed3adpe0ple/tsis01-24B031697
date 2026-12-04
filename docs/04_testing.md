@@ -1,10 +1,59 @@
 # Testing, security and quality
 
+All executed tests with real results are in [`tests.csv`](tests.csv). The traceability table below maps every acceptance criterion to its tests.
+
+## Requirements traceability
+
+| AC | Requirement / story | Tests | Result (latest) |
+| --- | --- | --- | --- |
+| AC-01 | FR-01 / US-01 | T-01 | PASS |
+| AC-02 | FR-01 / US-02 | T-02 | PASS |
+| AC-03 | FR-01 / US-02 | T-03 | PASS |
+| AC-04 | FR-10 / US-03 | T-04 | PASS |
+| AC-05 | FR-10 / US-03 | T-05 | PASS |
+| AC-06 | FR-03 / US-04 | T-06 | PASS |
+| AC-07 | NFR-01 / US-05 | T-07 | PASS |
+| AC-08 | FR-08 / US-06 | T-08 | PASS |
+| AC-09 | FR-08 / US-06 | T-09 | PASS |
+| AC-10 | NFR-02 / US-07 | T-10, T-12 | T-10 PASS, T-12 FAIL (D-03) |
+| AC-11 | FR-11 / US-08 | T-11 | PASS (local); hosted 404 routing to be checked after upload |
+
+Extra tests without an AC: privacy (T-13), HTML validity (T-14), performance (T-15), security (T-16), i18n consistency (T-17), links (T-18), deployed site (T-19).
+
 ## Automated checks
+
+Run on 2026-12-04 against the local build served with `python3 -m http.server --directory src`:
+
+| Tool | What it checks | Result |
+| --- | --- | --- |
+| `tools/e2e_check.py` (Playwright + Google Chrome, 375 px and 1280 px) | language switching, `<html lang>`, title, ?lang=, reload memory, menu, overflow, form validation, skip link, 404 page, console errors | all checks passed, 0 console errors |
+| `docs/evidence/local-run-2026-12-04b/extra-results.json` (Playwright) | mailto submission without HTTP requests, keyboard focus order and outline | passed |
+| `tools/check_i18n.py` | identical keys, no empty values, all HTML keys present | OK, 100 keys |
+| `npx html-validate` | HTML validity | 2 errors (D-01) |
+| Lighthouse 12, mobile | performance / accessibility / best practices / SEO | 81 / 100 / 100 / 100; CLS 0.397 (D-02); label-content-name mismatch (D-03) |
+
+Browsers covered so far: Google Chrome (headless, Linux) and the Chromium-based built-in browser of the Claude desktop app. Firefox and Safari were **not** available in the test environment (download blocked); they are planned for the manual test with another person on their own devices.
 
 ## Manual user testing
 
+Not done yet. Planned after deployment: one other person tests the hosted site on their phone and laptop in all three languages, and their notes and defects are recorded here.
+
 ## Defects and corrections
+
+| ID | Found by | Defect | Status |
+| --- | --- | --- | --- |
+| D-01 | T-14 | `<!doctype html>` in lowercase fails html-validate rule `doctype-style` | open |
+| D-02 | T-15 | Layout shift 0.397 on mobile: before JavaScript adds the `js` class, the mobile navigation is shown (no-JS fallback), then hidden, which pushes `<main>` up | open |
+| D-03 | T-12 | Brand link text "DB" does not match its aria-label "Deniyel Bedelov — home" (WCAG 2.5.3 Label in Name) | open |
+| D-04 | T-19 | Release not yet uploaded to InfinityFree `htdocs/` | open |
+| D-00 | content review before first test run | Completed-subjects list showed current fall 2026 courses as completed | fixed in commit "T5: add real completed subjects…" |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 
+- **HTTPS:** `https://deniyel-bedelov.xo.je/` opens with a valid certificate (checked 2026-12-04 in the built-in browser). `.htaccess` redirects HTTP to HTTPS and sets `upgrade-insecure-requests`. No `http://` assets (T-16).
+- **Input validation:** the only input is the contact form. Name (1–80 chars), e-mail (pattern, max 120), message (10–2000 chars) are validated client-side; values are only URL-encoded into a `mailto:` link and never inserted into the page as HTML, so there is no injection path. Nothing is sent to a server (T-09).
+- **Secrets:** the site has no API keys or credentials. Repository grep found no secrets (T-16). Hosting and FTP credentials are not stored in any file.
+- **Security headers:** `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, `Permissions-Policy` and a strict `Content-Security-Policy` (`script-src 'self'`, no inline scripts) are set in `.htaccess`; to be verified on the hosted site.
+- **Authentication:** none (`has_auth: false`); there is no private area.
+- **Graceful failure:** if a language file cannot be loaded, the built-in English text stays and a notice is shown; `localStorage` errors (private mode) are caught; without JavaScript the navigation is visible and the English content is readable.
+- **Backup:** full source in the public GitHub repository; the deployed copy in `htdocs/` is the release build of `src/`.
