@@ -47,7 +47,7 @@
 
     load: function (code) {
       if (I18n.cache[code]) return Promise.resolve(I18n.cache[code]);
-      return fetch(CONFIG.i18nPath + code + '.json', { cache: 'no-cache' })
+      return fetch(CONFIG.i18nPath + code + '.json')
         .then(function (res) {
           if (!res.ok) throw new Error('HTTP ' + res.status);
           return res.json();

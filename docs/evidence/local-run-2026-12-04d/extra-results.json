@@ -1,0 +1,50 @@
+{
+ "status_text": "Your mail app should open now. If it does not, write to d_bedelov@kbtu.kz.",
+ "errors_after_valid": [
+  "",
+  "",
+  ""
+ ],
+ "requests_after_submit": [],
+ "mailto_requests": [
+  "mailto:d_bedelov@kbtu.kz?subject=Message%20from%20the%20personal%20website&body="
+ ],
+ "focus_sequence": [
+  [
+   "A",
+   "Skip to content",
+   "solid",
+   "3px"
+  ],
+  [
+   "A",
+   "DB",
+   "solid",
+   "3px"
+  ],
+  [
+   "A",
+   "Education",
+   "solid",
+   "3px"
+  ],
+  [
+   "A",
+   "Subjects",
+   "solid",
+   "3px"
+  ],
+  [
+   "A",
+   "Activities",
+   "solid",
+   "3px"
+  ],
+  [
+   "A",
+   "Projects",
+   "solid",
+   "3px"
+  ]
+ ]
+}
