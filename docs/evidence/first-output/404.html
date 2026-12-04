@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title404">Page not found — Deniyel Bedelov</title>
+  <meta name="description" data-i18n-attr="content:e404.text" content="The page you are looking for does not exist or has moved.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script src="/assets/js/app.js" defer></script>
+</head>
+<body class="page-404">
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Deniyel Bedelov — home">DB</a>
+      <div class="lang-switch always" role="group" data-i18n-attr="aria-label:ui.langGroup" aria-label="Choose language">
+        <button type="button" data-lang="kk" data-testid="lang-kk" lang="kk" aria-pressed="false">KK</button>
+        <button type="button" data-lang="ru" data-testid="lang-ru" lang="ru" aria-pressed="false">RU</button>
+        <button type="button" data-lang="en" data-testid="lang-en" lang="en" aria-pressed="true">EN</button>
+      </div>
+    </div>
+  </header>
+  <p class="lang-error" role="status" hidden data-i18n="ui.langError">Translation could not be loaded. Showing English.</p>
+  <main id="main" tabindex="-1" class="container error-page">
+    <p class="code" aria-hidden="true">404</p>
+    <h1 data-i18n="e404.title">Page not found</h1>
+    <p data-i18n="e404.text">The page you are looking for does not exist or has moved.</p>
+    <p><a class="button primary" href="/" data-i18n="e404.home">Back to the home page</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Deniyel Bedelov — Information Systems student at KBTU</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Personal website of Deniyel Bedelov: education at KBTU, completed subjects, projects, activities and future plans.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#intro" aria-label="Deniyel Bedelov — home">DB</a>
+      <button class="menu-button" type="button" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span data-i18n="ui.menu">Menu</span>
+      </button>
+      <div class="nav-wrap" id="site-nav">
+        <nav aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="#education" data-i18n="nav.education">Education</a></li>
+            <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+            <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:ui.langGroup" aria-label="Choose language">
+          <button type="button" data-lang="kk" data-testid="lang-kk" lang="kk" aria-pressed="false">KK</button>
+          <button type="button" data-lang="ru" data-testid="lang-ru" lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-lang="en" data-testid="lang-en" lang="en" aria-pressed="true">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <p class="lang-error" role="status" hidden data-i18n="ui.langError">Translation could not be loaded. Showing English.</p>
+
+  <main id="main" tabindex="-1">
+    <section id="intro" class="intro" data-section="intro" aria-labelledby="intro-title">
+      <div class="container">
+        <p class="eyebrow" data-i18n="intro.hello">Hi, I'm</p>
+        <h1 id="intro-title" data-i18n="intro.name">Deniyel Bedelov</h1>
+        <p class="lead" data-i18n="intro.text">I am a third-year Information Systems student at Kazakh-British Technical University in Almaty. I am interested in backend development, data and AI tools, and in my free time I play the piano and the guitar.</p>
+        <p class="actions">
+          <a class="button primary" href="#contact" data-i18n="intro.ctaContact">Contact me</a>
+          <a class="button" href="#projects" data-i18n="intro.ctaProjects">See projects</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="education" data-section="education" class="reveal" aria-labelledby="education-title">
+      <div class="container">
+        <h2 id="education-title" data-i18n="education.title">Education</h2>
+        <ol class="timeline">
+          <li>
+            <h3 data-i18n="education.kbtu.title">Kazakh-British Technical University (KBTU)</h3>
+            <p class="meta" data-i18n="education.kbtu.meta">Bachelor's, Information Systems · 2024 – 2028 (expected)</p>
+            <p data-i18n="education.kbtu.text">Third-year student. Studying software engineering, information systems, networks and cybersecurity.</p>
+          </li>
+          <li>
+            <h3 data-i18n="education.lyceum.title">Lyceum No. 134, Almaty</h3>
+            <p class="meta" data-i18n="education.lyceum.meta">Grades 9 – 11</p>
+          </li>
+          <li>
+            <h3 data-i18n="education.gym.title">School-gymnasium No. 22, Almaty</h3>
+            <p class="meta" data-i18n="education.gym.meta">Grades 1 – 8</p>
+          </li>
+          <li>
+            <h3 data-i18n="education.step.title">STEP Computer Academy — junior academy</h3>
+            <p class="meta" data-i18n="education.step.meta">Diploma of completion</p>
+            <p data-i18n="education.step.text">My first structured course in programming and computer technology, taken while still at school.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="subjects" data-section="subjects" class="reveal alt" aria-labelledby="subjects-title">
+      <div class="container">
+        <h2 id="subjects-title" data-i18n="subjects.title">Completed subjects</h2>
+        <p data-i18n="subjects.lead">A selection of courses I have taken at KBTU.</p>
+        <ul class="cards">
+          <li class="card"><h3 data-i18n="subjects.se.title">Software Engineering (AI-Driven)</h3><p data-i18n="subjects.se.text">Requirements, UML modelling, testing, Git workflow with pull requests and code review, and working with AI coding assistants.</p></li>
+          <li class="card"><h3 data-i18n="subjects.bis.title">Basics of Information Systems</h3><p data-i18n="subjects.bis.text">How organisations use hardware, software, data and networks; supply chains and e-commerce markets.</p></li>
+          <li class="card"><h3 data-i18n="subjects.cyber.title">Cybersecurity Essentials (Cisco Networking Academy)</h3><p data-i18n="subjects.cyber.text">Threats and attacks, network defence, access control and cryptography, with hands-on labs.</p></li>
+          <li class="card"><h3 data-i18n="subjects.lit.title">Literature</h3><p data-i18n="subjects.lit.text">Close reading and reviews of works by Shakespeare, Poe, Kafka and Hesse, and analysis of literary devices.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="activities" data-section="activities" class="reveal" aria-labelledby="activities-title">
+      <div class="container">
+        <h2 id="activities-title" data-i18n="activities.title">Activities</h2>
+        <div class="columns">
+          <div>
+            <h3 data-i18n="activities.hobbies.title">Hobbies</h3>
+            <ul>
+              <li data-i18n="activities.hobbies.piano">Piano — I learn pieces from video game soundtracks.</li>
+              <li data-i18n="activities.hobbies.guitar">Guitar, both acoustic and electric.</li>
+              <li data-i18n="activities.hobbies.lit">Literature — mostly classic prose.</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="activities.achievements.title">Achievements</h3>
+            <ul>
+              <li data-i18n="activities.achievements.step">Diploma of the STEP Computer Academy junior academy.</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="activities.extra.title">Extracurricular</h3>
+            <ul>
+              <li data-i18n="activities.extra.aid">Co-founder of AID, a student startup in a team of three.</li>
+              <li data-i18n="activities.extra.goodbridge">Internship at Goodbridge.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" data-section="projects" class="reveal alt" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3 data-i18n="projects.aid.title">AID — AI assistant for businesses</h3>
+            <p data-i18n="projects.aid.text">A startup project: an AI assistant that answers a company's clients and works with the company's own data. My part is the infrastructure (Docker, PostgreSQL migrations, LLM integration) and legal checks of data sources.</p>
+            <p class="tags" data-i18n="projects.aid.tags">Docker · PostgreSQL · LLM</p>
+          </li>
+          <li class="card">
+            <h3 data-i18n="projects.campus.title">Smart Campus room checker</h3>
+            <p data-i18n="projects.campus.text">A course team project: a prototype that shows which university rooms are free, first built with Bolt.new, then developed in a team Git workflow with issues, pull requests and code review.</p>
+            <p class="tags" data-i18n="projects.campus.tags">Bolt.new · Git · Code review</p>
+          </li>
+          <li class="card">
+            <h3 data-i18n="projects.site.title">This website</h3>
+            <p data-i18n="projects.site.text">A three-language personal site built through a documented vibe-coding workflow: requirements, design, AI-assisted code, testing and review.</p>
+            <p><a href="https://github.com/iseed3adpe0ple/tsis01-24B031697" rel="noopener" data-i18n="projects.site.link">Source code on GitHub</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="plans" data-section="plans" class="reveal" aria-labelledby="plans-title">
+      <div class="container">
+        <h2 id="plans-title" data-i18n="plans.title">Future plans</h2>
+        <p data-i18n="plans.text1">I plan to graduate from KBTU in 2028.</p>
+        <p data-i18n="plans.text2">After that I want to do a master's degree abroad — in the USA, Canada or Europe — then build my career and life there and start a family.</p>
+      </div>
+    </section>
+
+    <section id="contact" data-section="contact" class="reveal alt" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+          <p data-i18n="contact.lead">The best way to reach me is by e-mail. The form below opens your own mail app; nothing is sent to or stored on this website.</p>
+          <ul class="contact-links">
+            <li><span data-i18n="contact.email">E-mail</span>: <a href="mailto:d_bedelov@kbtu.kz">d_bedelov@kbtu.kz</a></li>
+            <li><span data-i18n="contact.github">GitHub</span>: <a href="https://github.com/iseed3adpe0ple" rel="noopener">github.com/iseed3adpe0ple</a></li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="cf-name" data-i18n="form.name">Your name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="cf-name-error">
+            <p class="error" id="cf-name-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="cf-email" data-i18n="form.email">Your e-mail</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="cf-email-error">
+            <p class="error" id="cf-email-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="cf-message" data-i18n="form.message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" maxlength="2000" aria-describedby="cf-message-error"></textarea>
+            <p class="error" id="cf-message-error" aria-live="polite"></p>
+          </div>
+          <button class="button primary" type="submit" data-i18n="form.send">Send</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="privacy" data-section="privacy" class="reveal" aria-labelledby="privacy-title">
+      <div class="container">
+        <h2 id="privacy-title" data-i18n="privacy.title">Privacy</h2>
+        <p data-i18n="privacy.text">This site has no login, no cookies, no analytics and no database. Your language choice is saved only in your own browser. The contact form does not send data to the server. I publish only information I am comfortable sharing: no phone number, address, birth date, grades or documents.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.text">© 2026 Deniyel Bedelov. Built for KBTU Software Engineering, TSIS #01.</p>
+    </div>
+  </footer>
+</body>
+</html>
