@@ -34,11 +34,16 @@ Run on 2026-12-04 against the local build served with `python3 -m http.server --
 | `npx html-validate` | HTML validity | first run 2 errors (D-01); after fix 0 errors |
 | Lighthouse 12, mobile | performance / accessibility / best practices / SEO | first run 81 / 100 / 100 / 100 with CLS 0.397 (D-02) and label mismatch (D-03); after fixes 100 / 100 / 100 / 100, CLS 0 |
 
-Browsers covered so far: Google Chrome (headless, Linux) and the Chromium-based built-in browser of the Claude desktop app. Firefox and Safari were **not** available in the test environment (download blocked); they are planned for the manual test with another person on their own devices.
+Browsers covered so far: Google Chrome (headless, Linux) and the Chromium-based built-in browser of the Claude desktop app. Firefox and Safari were **not** available in the automated test environment (download blocked). Safari on iPhone was covered by the manual test (T-33); Firefox remains untested.
 
 ## Manual user testing
 
-Not done yet. Planned after deployment: one other person tests the hosted site on their phone and laptop in all three languages, and their notes and defects are recorded here.
+| Test | Who | Device / browser | What was done | Result |
+| --- | --- | --- | --- | --- |
+| T-33 | Vova (another person, a friend) | iPhone, Safari | Opened https://deniyel-bedelov.xo.je and looked through the site | Reported that the site looks good; no defects reported |
+| T-34 | Me | My phone | Opened the hosted site and looked through it | Looks good; no defects found |
+
+Honest scope note: the testers gave a general visual verdict; detailed checks of every acceptance criterion were done by the automated tests above. Firefox was not tested by anyone (known limitation).
 
 ## Defects and corrections
 
