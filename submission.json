@@ -1,12 +1,12 @@
 {
   "student_id": "24B031697",
   "full_name": "Bedelov Deniyel",
-  "group": "Tuesday 13:00-16:00",
+  "group": "Tue, 13 - 16",
   "site_url": "https://deniyel-bedelov.xo.je",
   "repo_url": "https://github.com/iseed3adpe0ple/tsis01-24B031697",
   "release_tag": "v1.0",
-  "vibe_platform": "Claude (claude.ai), model Claude Opus 5.5",
-  "vibe_project_url": "https://claude.ai/code/session_01EPYLWSkCnMJanhFZ2JetKb",
+  "vibe_platform": "Claude",
+  "vibe_project_url": "",
   "languages": [
     "kk",
     "ru",

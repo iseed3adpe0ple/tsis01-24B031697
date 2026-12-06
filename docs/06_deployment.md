@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | InfinityFree (free plan, free subdomain) | Hosting of the website | https://deniyel-bedelov.xo.je | yes — valid certificate, HTTP redirects to HTTPS (T-29), HSTS (T-32) |
 | GitHub | Public source repository and backup | https://github.com/iseed3adpe0ple/tsis01-24B031697 | yes |
-| Claude (claude.ai) | Vibe-coding tool (AI assistant session) | see `submission/02_Source.txt` | yes |
+| Claude (claude.ai) | Vibe-coding tool (AI assistant session) | private session, no public share link — exchanges in `ai/` | yes |
 
 Nothing was bought: no paid hosting, no custom domain, no paid plan of the AI tool.
 
